@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SkybuildUK - CAD-to-BOQ, 4D Unreal Visualization &amp; Drone Operations</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="icon" type="image/png" href="/icon.png" />
+  </head>
+  <body>
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <a href="#home" class="brand">
+          <img src="/icon.png" alt="SkybuildUK" />
+          <span>SKYBUILD<span class="brand-accent">UK</span></span>
+        </a>
+        <button
+          type="button"
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-expanded="false"
+          aria-controls="nav-list"
+        >
+          Menu
+        </button>
+        <ul class="nav-list" id="nav-list">
+          <li><a href="#capabilities">Pipeline</a></li>
+          <li><a href="#workflow">Workflow</a></li>
+          <li><a href="../4d-viewer/">4D Viewer</a></li>
+          <li><a href="../4d-video/">4D Render</a></li>
+          <li><a href="#team">Team</a></li>
+          <li><a href="#contact" class="nav-cta">Contact us</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-media">
+          <img src="/Background.png" alt="Aerial view of a UK development site" />
+          <div class="hero-scrim"></div>
+        </div>
+        <div class="container hero-content">
+          <h1 class="hero-title">From site drawings to 4D build clarity</h1>
+          <p class="hero-subtitle">
+            Auditable CAD-to-BOQ quantities, real-world Unreal Engine 4D sequencing, and commercial drone surveying for UK construction teams.
+          </p>
+          <a href="#capabilities" class="btn-primary">Explore the pipeline</a>
+        </div>
+      </section>
+
+      <section class="section" id="capabilities">
+        <div class="container">
+          <h2 class="section-heading">Three stages, one verified site model</h2>
+
+          <div class="tablist" role="tablist" aria-label="Core pipeline stages">
+            <button
+              type="button"
+              class="tab-btn"
+              role="tab"
+              id="tab-boq"
+              aria-selected="true"
+              aria-controls="panel-boq"
+            >
+              CAD-to-BOQ &amp; VE
+            </button>
+            <button
+              type="button"
+              class="tab-btn"
+              role="tab"
+              id="tab-4d"
+              aria-selected="false"
+              aria-controls="panel-4d"
+            >
+              4D Unreal &amp; Cesium
+            </button>
+            <button
+              type="button"
+              class="tab-btn"
+              role="tab"
+              id="tab-drone"
+              aria-selected="false"
+              aria-controls="panel-drone"
+            >
+              Drone capture &amp; NanoGS
+            </button>
+          </div>
+
+          <div class="stage-panel" role="tabpanel" id="panel-boq" aria-labelledby="tab-boq">
+            <div class="stage-media">
+              <img src="/3d-scan.png" alt="Phase-verified 3D earthworks and structural model" />
+            </div>
+            <div class="stage-copy">
+              <h3>Reconcile quantities directly against 3D phase geometry</h3>
+              <p>
+                Convert CAD and PDF drawing packages into auditable Bills of Quantities, Contract Sum Analysis workbooks, and Value Engineering option comparisons across cut and fill, foundations, and steel frame phases.
+              </p>
+              <a href="../4d-viewer/" class="text-link">Launch 4D viewer &rarr;</a>
+            </div>
+          </div>
+
+          <div
+            class="stage-panel"
+            role="tabpanel"
+            id="panel-4d"
+            aria-labelledby="tab-4d"
+            hidden
+          >
+            <div class="stage-media">
+              <img src="/olympic_3d.png" alt="Unreal Engine 5 geospatial 4D construction sequence" />
+            </div>
+            <div class="stage-copy">
+              <h3>See programme and cost unfold on real-world terrain</h3>
+              <p>
+                Place phase-verified 3D build models into geospatial Unreal Engine 5 environments with Cesium terrain, linking Gantt milestones and BOQ quantities to interactive walkthroughs and fly-in renders.
+              </p>
+              <a href="../4d-video/" class="text-link">Watch 4D render &rarr;</a>
+            </div>
+          </div>
+
+          <div
+            class="stage-panel"
+            role="tabpanel"
+            id="panel-drone"
+            aria-labelledby="tab-drone"
+            hidden
+          >
+            <div class="stage-media">
+              <img src="/wembley_3d.png" alt="Commercial drone photogrammetry and 3D Gaussian Splatting capture" />
+            </div>
+            <div class="stage-copy">
+              <h3>Verify planned phasing against live site reality</h3>
+              <p>
+                Repeatable commercial drone surveys, close-range inspections, and 3D Gaussian Splatting captures that track earthworks, structural milestones, and site logistics without halting works.
+              </p>
+              <a href="../drone-operations.html" class="text-link">Explore drone operations &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="workflow">
+        <div class="container">
+          <h2 class="section-heading">How drawings become a live 4D delivery</h2>
+          <div class="workflow-grid">
+            <article class="workflow-step">
+              <h3>Drawings and drone capture</h3>
+              <p>
+                Extract site geometry from CAD and PDF packages and anchor it to real-world coordinates using aerial survey data.
+              </p>
+            </article>
+            <article class="workflow-step">
+              <h3>Verified BOQ and phase models</h3>
+              <p>
+                Build phase-by-phase 3D geometry across cut and fill, foundations, and steel frame, reconciled to auditable Excel BOQ and Value Engineering sheets.
+              </p>
+            </article>
+            <article class="workflow-step">
+              <h3>4D Unreal and Cesium delivery</h3>
+              <p>
+                Sequence the verified build on geospatial terrain for stakeholder walkthroughs, programme reviews, and HUD-overlaid progress video.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="work">
+        <div class="container">
+          <h2 class="section-heading">Built for developers, estimators, and site teams</h2>
+          <div class="proof-grid">
+            <article class="proof-item">
+              <figure>
+                <img src="/battersea_3d.png" alt="High-density urban 3D site reconstruction" />
+              </figure>
+              <h3>Geospatial context for urban builds</h3>
+              <p>Multi-angle aerial captures and 3D context models supporting logistics planning, crane siting, and stakeholder sign-off.</p>
+            </article>
+            <article class="proof-item">
+              <figure>
+                <img src="/wembley_3d.png" alt="Real-time Unreal Engine spatial inspection model" />
+              </figure>
+              <h3>Commercial clarity before breaking ground</h3>
+              <p>Interactive Unreal Engine scenes tied to phase quantities so teams can test foundation options and phasing early.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="team">
+        <div class="container">
+          <h2 class="section-heading">Specialists in construction, flight, and real-time 3D</h2>
+          <div class="team-grid">
+            <article class="team-member">
+              <div class="team-photo">
+                <img src="/saul.png" alt="Saul Fitzpatrick" />
+              </div>
+              <div class="team-meta">
+                <h3>Saul Fitzpatrick</h3>
+                <p class="team-role">Drone and Construction Expert</p>
+                <p class="team-bio">
+                  Combining commercial drone operations with UK construction delivery to turn site captures into actionable programme and quantity insights.
+                </p>
+              </div>
+            </article>
+
+            <article class="team-member">
+              <div class="team-photo">
+                <img src="/ben.png" alt="Ben Hiron-Grimes" />
+              </div>
+              <div class="team-meta">
+                <h3>Ben Hiron-Grimes</h3>
+                <p class="team-role">Unreal Engine and 4D Visualization Expert</p>
+                <p class="team-bio">
+                  Building automated CAD-to-3D pipelines, Cesium geospatial scenes, and interactive Unreal Engine digital twins linked directly to project BOQ data.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <div class="container footer-inner">
+        <div>
+          <a href="#home" class="brand">
+            <span>SKYBUILD<span class="brand-accent">UK</span></span>
+          </a>
+          <p class="footer-copy">&copy; 2026 SkybuildUK. CAD-to-BOQ intelligence, 4D Unreal visualization, and commercial drone operations.</p>
+        </div>
+        <div class="footer-links">
+          <a href="../index.html">Original site</a>
+          <a href="../drone-operations.html">Drone operations</a>
+          <a href="../4d-viewer/">4D Viewer</a>
+          <a href="../4d-video/">4D Render</a>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

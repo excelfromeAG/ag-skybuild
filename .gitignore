@@ -31,3 +31,5 @@ __pycache__/
 # Local Unreal Engine plugin junction
 Plugins/NanoGS
 
+
+marketing/

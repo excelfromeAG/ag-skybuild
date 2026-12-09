@@ -1,0 +1,231 @@
+/* ==========================================================================
+   SkybuildUK Portable Design System & Theme Stylesheet
+   Source: https://skybuild.uk (src/styles/style.css)
+   Drop this file into any web project or HTML artifact to apply the
+   SkybuildUK dark-tech & glassmorphism visual scheme.
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@300;400;700;900&display=swap');
+
+:root {
+  /* Core Palette */
+  --sb-bg-color: #0b0f19;
+  --sb-bg-deep: #06080d;
+  --sb-bg-footer: #000000;
+  --sb-bg-surface: rgba(20, 26, 40, 0.6);
+  --sb-bg-surface-solid: #141a28;
+  --sb-bg-nav: rgba(11, 15, 25, 0.85);
+
+  /* Text */
+  --sb-text-main: #e2e8f0;
+  --sb-text-muted: #94a3b8;
+  --sb-text-inverse: #ffffff;
+
+  /* Brand & Accents */
+  --sb-primary: #3b82f6;
+  --sb-primary-hover: #2563eb;
+  --sb-accent: #00f0ff;
+  --sb-accent-secondary: #38bdf8;
+
+  /* Gradients */
+  --sb-gradient-accent: linear-gradient(135deg, var(--sb-accent) 0%, var(--sb-primary) 100%);
+  --sb-gradient-primary: linear-gradient(135deg, var(--sb-primary) 0%, var(--sb-primary-hover) 100%);
+  --sb-gradient-overlay: linear-gradient(180deg, rgba(11, 15, 25, 0.8) 0%, rgba(11, 15, 25, 0.4) 50%, rgba(11, 15, 25, 1) 100%);
+  --sb-gradient-section: linear-gradient(180deg, var(--sb-bg-color) 0%, var(--sb-bg-deep) 100%);
+
+  /* Borders & Glassmorphism */
+  --sb-border-subtle: 1px solid rgba(255, 255, 255, 0.05);
+  --sb-border-glass: 1px solid rgba(255, 255, 255, 0.1);
+  --sb-border-button: 1px solid rgba(255, 255, 255, 0.2);
+  --sb-blur-sm: blur(10px);
+  --sb-blur-md: blur(12px);
+
+  /* Shadows & Glows */
+  --sb-shadow-nav: 0 4px 30px rgba(0, 0, 0, 0.3);
+  --sb-shadow-primary: 0 10px 20px rgba(59, 130, 246, 0.4);
+
+  /* Typography */
+  --sb-font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --sb-font-display: 'Outfit', 'Space Grotesk', sans-serif;
+
+  /* Radii & Layout */
+  --sb-radius-sm: 4px;
+  --sb-radius-md: 16px;
+  --sb-radius-pill: 50px;
+  --sb-container-max: 1200px;
+
+  /* Transitions */
+  --sb-ease-fast: 0.3s ease;
+  --sb-ease-smooth: 0.4s ease;
+}
+
+/* Base Reset & Theme Defaults */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--sb-font-sans);
+  background-color: var(--sb-bg-color);
+  color: var(--sb-text-main);
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, .sb-display {
+  font-family: var(--sb-font-display);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+/* Typography Utilities */
+.sb-text-gradient {
+  background: var(--sb-gradient-accent);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.sb-text-muted {
+  color: var(--sb-text-muted);
+}
+
+.sb-text-accent {
+  color: var(--sb-accent);
+}
+
+/* Layout */
+.sb-container {
+  max-width: var(--sb-container-max);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.sb-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 32px;
+}
+
+/* Glass Surfaces & Cards */
+.sb-glass {
+  background: var(--sb-bg-surface);
+  border: var(--sb-border-subtle);
+  backdrop-filter: var(--sb-blur-sm);
+  -webkit-backdrop-filter: var(--sb-blur-sm);
+  border-radius: var(--sb-radius-md);
+}
+
+.sb-card {
+  background: var(--sb-bg-surface);
+  border: var(--sb-border-subtle);
+  backdrop-filter: var(--sb-blur-sm);
+  -webkit-backdrop-filter: var(--sb-blur-sm);
+  padding: 40px 32px;
+  border-radius: var(--sb-radius-md);
+  transition: transform var(--sb-ease-smooth), border-color var(--sb-ease-smooth);
+}
+
+.sb-card:hover {
+  transform: translateY(-10px);
+  border-color: var(--sb-primary);
+}
+
+.sb-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 16px;
+}
+
+.sb-card p {
+  color: var(--sb-text-muted);
+}
+
+/* Sticky Glass Navigation */
+.sb-nav {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  background: var(--sb-bg-nav);
+  backdrop-filter: var(--sb-blur-md);
+  -webkit-backdrop-filter: var(--sb-blur-md);
+  padding: 15px 0;
+  box-shadow: var(--sb-shadow-nav);
+  border-bottom: var(--sb-border-subtle);
+}
+
+/* Buttons */
+.sb-btn-primary {
+  background: var(--sb-gradient-primary);
+  color: var(--sb-text-inverse);
+  padding: 12px 24px;
+  border-radius: var(--sb-radius-pill);
+  font-family: var(--sb-font-sans);
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-block;
+  border: var(--sb-border-glass);
+  cursor: pointer;
+  transition: transform var(--sb-ease-fast), box-shadow var(--sb-ease-fast);
+}
+
+.sb-btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--sb-shadow-primary);
+}
+
+.sb-btn-secondary {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: var(--sb-blur-sm);
+  -webkit-backdrop-filter: var(--sb-blur-sm);
+  color: var(--sb-text-inverse);
+  padding: 12px 24px;
+  border-radius: var(--sb-radius-pill);
+  font-family: var(--sb-font-sans);
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-block;
+  border: var(--sb-border-button);
+  cursor: pointer;
+  transition: background var(--sb-ease-fast), transform var(--sb-ease-fast);
+}
+
+.sb-btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateY(-2px);
+}
+
+/* Badges / Pills */
+.sb-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: var(--sb-radius-pill);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--sb-accent);
+  background: rgba(0, 240, 255, 0.08);
+  border: 1px solid rgba(0, 240, 255, 0.25);
+}
+
+/* Motion */
+.sb-fade-in-up {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.sb-fade-in-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
