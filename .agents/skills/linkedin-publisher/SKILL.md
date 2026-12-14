@@ -13,7 +13,7 @@ Publish updates to the SkybuildUK LinkedIn Company Page from `D:\Projects\WEBSIT
 2. **Environment Credentials**: Read `LINKEDIN_ORG_ID` and `LINKEDIN_ACCESS_TOKEN` exclusively from Windows User environment variables (`[Environment]::GetEnvironmentVariable(..., "User")`). Never hardcode or log tokens.
 3. **Copy Guidelines**:
    - Match SkybuildUK's grounded, practical, direct tone.
-   - Keep posts concise: 1–2 sentence hook, 2–3 concrete bullet points if needed, and a clear link back to `skybuild.uk` or the Blogger post.
+   - Keep posts concise: 1–2 sentence hook, 2–3 concrete bullet points if needed, and a clear link back to the site or Blogger post.
 4. **Media & Links**:
    - For text-only posts, pass `-Message "..."`.
    - For link/article posts, pass `-Link "<url>"` (and optional `-LinkTitle "..."`, `-LinkDescription "..."`, `-ImagePath "<path>"` as thumbnail). Note: LinkedIn's `/rest/posts` API does not auto-scrape URLs, so provide `-LinkTitle` for clean article cards.

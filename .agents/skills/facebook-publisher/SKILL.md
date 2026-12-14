@@ -13,7 +13,7 @@ Publish updates to the SkybuildUK Facebook Page from `D:\Projects\WEBSITES\Skybu
 2. **Environment Credentials**: Read `FB_PAGE_ID` and `FB_PAGE_ACCESS_TOKEN` exclusively from Windows User environment variables (`[Environment]::GetEnvironmentVariable(..., "User")`). Never hardcode or log tokens.
 3. **Copy Guidelines**:
    - Match SkybuildUK's grounded, practical, direct tone.
-   - Keep posts concise: 1–2 sentence hook, 2–3 concrete bullet points if needed, and a clear link back to `skybuild.uk` or the Blogger post.
+   - Keep posts concise: 1–2 sentence hook, 2–3 concrete bullet points if needed, and a clear link back to the site or Blogger post.
 4. **Media & Links**:
    - For link posts without a custom image, pass `-Link "<url>"` so Facebook generates the Open Graph link card.
    - For posts with a local image (e.g., from `public/` or `marketing/campaigns/`), pass `-ImagePath "<path>"` and include any URL inside `-Message`.

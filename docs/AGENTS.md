@@ -26,4 +26,4 @@ This directory documents the specialized AI subagents and custom skills generate
 
 ### `manage-skybuild-server`
 - **Location:** `C:\Users\benhi\.gemini\config\skills\manage-skybuild-server\SKILL.md`
-- **Usage:** Administrative SSH and SCP deployment commands to deploy the production build to `skybuild.uk` (`35.214.70.40`).
+- **Usage:** Administrative SSH and SCP deployment commands to deploy the production build to the remote server (`35.214.70.40`).
