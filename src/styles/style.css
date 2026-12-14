@@ -79,8 +79,9 @@ a {
     backdrop-filter var(--dur-fast) var(--ease-out);
 }
 
-.site-header.is-scrolled {
-  background-color: rgba(9, 12, 18, 0.9);
+.site-header.is-scrolled,
+.site-header.menu-open {
+  background-color: rgba(9, 12, 18, 0.96);
   backdrop-filter: blur(12px);
   border-bottom-color: var(--border-hairline);
 }
@@ -193,10 +194,11 @@ a {
   position: absolute;
   inset: 0;
   background: linear-gradient(
-    to top,
-    rgba(9, 12, 18, 0.94) 0%,
-    rgba(9, 12, 18, 0.68) 42%,
-    rgba(9, 12, 18, 0.28) 100%
+    to bottom,
+    rgba(9, 12, 18, 0.72) 0%,
+    rgba(9, 12, 18, 0.22) 24%,
+    rgba(9, 12, 18, 0.56) 62%,
+    rgba(9, 12, 18, 0.95) 100%
   );
 }
 
@@ -415,7 +417,8 @@ a {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: top;
+  object-position: center top;
+  transform: scale(1.08);
 }
 
 .team-bio h3 {

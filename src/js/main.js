@@ -17,9 +17,14 @@ function initMobileNav() {
   const navList = document.getElementById('nav-list');
   if (!toggle || !navList) return;
 
+  const header = document.getElementById('site-header');
+
   const setOpen = (isOpen) => {
     toggle.setAttribute('aria-expanded', String(isOpen));
     navList.classList.toggle('is-open', isOpen);
+    if (header) {
+      header.classList.toggle('menu-open', isOpen);
+    }
   };
 
   toggle.addEventListener('click', () => {
