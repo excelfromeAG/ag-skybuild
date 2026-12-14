@@ -538,6 +538,10 @@ a {
     padding: 96px 0 48px;
   }
 
+  .hero-media img {
+    object-position: 78% center;
+  }
+
   .tablist {
     width: 100%;
     flex-direction: column;
