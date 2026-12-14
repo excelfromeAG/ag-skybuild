@@ -3,109 +3,209 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>SkybuildUK - Drone & Unreal Engine Expertise</title>
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@300;400;700;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/src/styles/style.css">
-    <link rel="icon" type="image/png" href="/icon.png">
+    <title>SkybuildUK - 4D Unreal Visualization, CAD-to-BOQ &amp; Drone Operations</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/styles/style.css" />
+    <link rel="icon" type="image/png" href="/icon.png" />
   </head>
   <body>
-    <nav class="nav" id="nav">
-      <div class="nav-container">
-        <div class="logo">
-          <img src="/icon.png" alt="SkybuildUK Logo" id="logo-img" />
-          <span id="logo-text" style="display:none;">SKYBUILD<span class="accent">UK</span></span>
-        </div>
-        <ul class="nav-links">
-          <li><a href="#home">Home</a></li>
-          <li><a href="#services">Services</a></li>
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <a href="#home" class="brand">
+          <img src="/icon.png" alt="SkybuildUK" />
+          <span>SKYBUILD<span class="brand-accent">UK</span></span>
+        </a>
+        <button
+          type="button"
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-expanded="false"
+          aria-controls="nav-list"
+        >
+          Menu
+        </button>
+        <ul class="nav-list" id="nav-list">
+          <li><a href="#capabilities">Pipeline</a></li>
+          <li><a href="#workflow">Workflow</a></li>
           <li><a href="./4d-viewer/">4D Viewer</a></li>
           <li><a href="./4d-video/">4D Render</a></li>
-          <li><a href="#team">Our Team</a></li>
-          <li><a href="#contact" class="btn-primary">Contact Us</a></li>
+          <li><a href="./drone-operations.html">Drone Ops</a></li>
+          <li><a href="#team">Team</a></li>
+          <li><a href="#contact" class="nav-cta">Contact us</a></li>
         </ul>
-      </div>
-    </nav>
-
-    <header class="hero" id="home">
-      <div class="hero-bg">
-        <img src="/Background.png" alt="Hero Background">
-        <div class="overlay"></div>
-      </div>
-      <div class="hero-content fade-in-up">
-        <h1>Building the Future with <br/><span class="text-gradient">Precision & Vision</span></h1>
-        <p>Expert drone operations, construction monitoring, and cutting-edge Unreal Engine visualization.</p>
-        <div class="hero-buttons">
-          <a href="#team" class="btn-primary">Meet Our Experts</a>
-          <a href="#services" class="btn-secondary">Explore Services</a>
-        </div>
       </div>
     </header>
 
-    <section class="services" id="services">
-      <div class="container">
-        <h2 class="section-title fade-in-up">Our Capabilities</h2>
-        <div class="grid">
-          <div class="card fade-in-up" style="transition-delay: 0.1s;">
-            <div class="card-icon">🚁</div>
-            <h3>Drone Operations</h3>
-            <p>Advanced aerial surveys, site inspections, and precise photogrammetry tailored for construction projects.</p>
-            <a href="./drone-operations.html" class="btn-secondary" style="margin-top: 20px; display: inline-block; padding: 8px 16px; font-size: 0.9rem;">Explore Drone Operations</a>
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-media">
+          <img src="/Background.png" alt="Aerial view of a UK construction development site" />
+          <div class="hero-scrim" aria-hidden="true"></div>
+        </div>
+        <div class="container hero-content">
+          <h1 class="hero-title">From site drawings to 4D build clarity</h1>
+          <p class="hero-subtitle">
+            Auditable CAD-to-BOQ quantities, real-world Unreal Engine 4D sequencing, and commercial drone surveying for UK construction teams.
+          </p>
+          <a href="#capabilities" class="btn-primary">Explore the pipeline</a>
+        </div>
+      </section>
+
+      <section class="section" id="capabilities">
+        <div class="container">
+          <h2 class="section-heading">Three stages, one verified site model</h2>
+
+          <div class="tablist" role="tablist" aria-label="Core pipeline stages">
+            <button
+              type="button"
+              class="tab-btn"
+              role="tab"
+              id="tab-boq"
+              aria-selected="true"
+              aria-controls="panel-boq"
+            >
+              CAD-to-BOQ &amp; VE
+            </button>
+            <button
+              type="button"
+              class="tab-btn"
+              role="tab"
+              id="tab-4d"
+              aria-selected="false"
+              aria-controls="panel-4d"
+            >
+              4D Unreal &amp; Cesium
+            </button>
+            <button
+              type="button"
+              class="tab-btn"
+              role="tab"
+              id="tab-drone"
+              aria-selected="false"
+              aria-controls="panel-drone"
+            >
+              Drone capture &amp; NanoGS
+            </button>
           </div>
-          <div class="card fade-in-up" style="transition-delay: 0.2s;">
-            <div class="card-icon">🏗️</div>
-            <h3>Construction Monitoring</h3>
-            <p>Track progress, manage logistics, and ensure compliance using real-time data and high-resolution imagery.</p>
-            <a href="./4d-viewer/" class="btn-secondary" style="margin-top: 20px; display: inline-block; padding: 8px 16px; font-size: 0.9rem;">Launch 4D Viewer</a>
+
+          <div class="stage-panel" role="tabpanel" id="panel-boq" aria-labelledby="tab-boq">
+            <div class="stage-media">
+              <img src="/3d-scan.png" alt="Phase-verified 3D earthworks and structural model" />
+            </div>
+            <div class="stage-copy">
+              <h3>Reconcile quantities directly against 3D phase geometry</h3>
+              <p>
+                Every slab, footing, cut-fill volume, and steel frame bay is measured from drawing datum to live workbook formula so quantity surveyors can audit every line item.
+              </p>
+              <a href="./4d-viewer/" class="text-link">Open the 4D construction viewer</a>
+            </div>
           </div>
-          <div class="card fade-in-up" style="transition-delay: 0.3s;">
-            <div class="card-icon">🎮</div>
-            <h3>Unreal Engine</h3>
-            <p>Immersive 3D architectural visualizations, real-time walkthroughs, and interactive digital twins.</p>
-            <a href="./4d-video/" class="btn-secondary" style="margin-top: 20px; display: inline-block; padding: 8px 16px; font-size: 0.9rem;">Watch 4D Render</a>
+
+          <div class="stage-panel" role="tabpanel" id="panel-4d" aria-labelledby="tab-4d" hidden>
+            <div class="stage-media">
+              <img src="/wembley_3d.png" alt="Unreal Engine 5 4D site visualization with geographic context" />
+            </div>
+            <div class="stage-copy">
+              <h3>Walk stakeholders through every construction week in real time</h3>
+              <p>
+                Link your project programme directly to Unreal Engine 5 and Cesium terrain so clients, planners, and site managers inspect crane zones, sequence clashes, and handovers before work starts.
+              </p>
+              <a href="./4d-video/" class="text-link">Watch the 4D render showcase</a>
+            </div>
+          </div>
+
+          <div class="stage-panel" role="tabpanel" id="panel-drone" aria-labelledby="tab-drone" hidden>
+            <div class="stage-media">
+              <img src="/olympic_3d.png" alt="High-resolution aerial photogrammetry and 3D Gaussian Splat site capture" />
+            </div>
+            <div class="stage-copy">
+              <h3>Compare as-built aerial progress against the baseline twin</h3>
+              <p>
+                Scheduled RTK drone flights feed photogrammetry and 3D Gaussian Splatting directly into your site model for rapid earthworks checks, logistics reviews, and compliance records.
+              </p>
+              <a href="./drone-operations.html" class="text-link">Explore drone mission planning</a>
+            </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section class="team" id="team">
-      <div class="container">
-        <h2 class="section-title fade-in-up">Our Expert Team</h2>
-        <div class="team-grid">
-          <div class="team-card fade-in-up" style="transition-delay: 0.1s;">
-            <div class="team-image-wrapper">
-              <img src="/saul.png" alt="Saul Fitzpatrick">
-            </div>
-            <div class="team-info">
-              <h3>Saul Fitzpatrick</h3>
-              <p class="role">Drone and Construction Expert</p>
-              <p class="bio">Leveraging advanced drone technology to provide actionable construction insights.</p>
-            </div>
-          </div>
-          <div class="team-card fade-in-up" style="transition-delay: 0.3s;">
-            <div class="team-image-wrapper">
-              <img src="/ben.png" alt="Ben Hiron-Grimes">
-            </div>
-            <div class="team-info">
-              <h3>Ben Hiron-Grimes</h3>
-              <p class="role">Unreal Engine Expert</p>
-              <p class="bio">Transforming blueprints into highly interactive and realistic digital environments.</p>
-            </div>
+      <section class="section section-alt" id="workflow">
+        <div class="container">
+          <h2 class="section-heading">Built for commercial &amp; site teams</h2>
+          <div class="workflow-list">
+            <article class="workflow-row">
+              <h3>Verified quantities from CAD to workbook</h3>
+              <p>
+                Structured takeoffs link structural steel, substructure pads, and earthworks directly to live Excel formulas with zero hardcoded totals.
+              </p>
+            </article>
+            <article class="workflow-row">
+              <h3>Real-world georeferenced 4D sequencing</h3>
+              <p>
+                Interactive web and Unreal Engine views tie each phase to programme dates so logistics, access routes, and critical-path handovers stay visible.
+              </p>
+            </article>
+            <article class="workflow-row">
+              <h3>Repeatable aerial capture on active sites</h3>
+              <p>
+                Calibrated flight grids, CAA-compliant mission planning, and NanoGS point-cloud alignment keep progress tracking accurate week after week.
+              </p>
+            </article>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <footer id="contact">
-      <div class="container footer-content">
+      <section class="section" id="team">
+        <div class="container">
+          <h2 class="section-heading">Leadership</h2>
+          <div class="team-grid">
+            <article class="team-member">
+              <div class="team-photo">
+                <img src="/saul.png" alt="Saul Fitzpatrick" />
+              </div>
+              <div class="team-bio">
+                <h3>Saul Fitzpatrick</h3>
+                <p class="team-role">Drone Operations &amp; Construction</p>
+                <p>
+                  Leads commercial UAV surveying, site logistics monitoring, and construction progress reporting across UK infrastructure and commercial builds.
+                </p>
+              </div>
+            </article>
+            <article class="team-member">
+              <div class="team-photo">
+                <img src="/ben.png" alt="Ben Hiron-Grimes" />
+              </div>
+              <div class="team-bio">
+                <h3>Ben Hiron-Grimes</h3>
+                <p class="team-role">Unreal Engine &amp; 4D Visualization</p>
+                <p>
+                  Architects CAD-to-3D pipelines, Unreal Engine 5 digital twins, and 3D Gaussian Splatting workflows from engineering drawings to live review.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <div class="container footer-inner">
         <div class="footer-brand">
-          <h2>SKYBUILD<span class="accent">UK</span></h2>
-          <p>Innovating the intersection of construction and technology.</p>
+          <span class="brand-wordmark">SKYBUILD<span class="brand-accent">UK</span></span>
+          <p>Commercial drone surveying, CAD-to-BOQ verification, and Unreal Engine 4D visualization.</p>
         </div>
-        <div class="footer-links">
-          <p>&copy; 2026 SkybuildUK. All rights reserved.</p>
+        <div class="footer-meta">
+          <nav class="footer-nav" aria-label="Footer navigation">
+            <a href="./4d-viewer/">4D Viewer</a>
+            <a href="./4d-video/">4D Render</a>
+            <a href="./drone-operations.html">Drone Ops</a>
+          </nav>
+          <p class="copyright">&copy; 2026 SkybuildUK. All rights reserved.</p>
         </div>
       </div>
     </footer>
